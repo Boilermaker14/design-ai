@@ -1,0 +1,22 @@
+{
+  "slug": "udemy",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "soft",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/udemy/DESIGN.md",
+    "sourceHash16": "af23697a6440ac9f",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

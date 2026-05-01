@@ -1,0 +1,22 @@
+{
+  "slug": "substack",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/substack/DESIGN.md",
+    "sourceHash16": "1398440597db4add",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

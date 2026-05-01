@@ -1,0 +1,3143 @@
+{
+  "meta": {
+    "count": 116,
+    "mode": "strict-single-file-isolation",
+    "notes": "Each brand scaffold is compiled only from its own DESIGN.md without cross-brand reads."
+  },
+  "scaffolds": {
+    "1password": {
+      "slug": "1password",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "warm",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/1password/DESIGN.md",
+        "sourceHash16": "81e9cec0134ee9fc",
+        "compiledFromSingleFile": true
+      }
+    },
+    "acer": {
+      "slug": "acer",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/acer/DESIGN.md",
+        "sourceHash16": "1c65079720d3199f",
+        "compiledFromSingleFile": true
+      }
+    },
+    "adobe": {
+      "slug": "adobe",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/adobe/DESIGN.md",
+        "sourceHash16": "043ad3f20c321fef",
+        "compiledFromSingleFile": true
+      }
+    },
+    "affirm": {
+      "slug": "affirm",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/affirm/DESIGN.md",
+        "sourceHash16": "2a59f75198b5bb2d",
+        "compiledFromSingleFile": true
+      }
+    },
+    "airbnb": {
+      "slug": "airbnb",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/airbnb/DESIGN.md",
+        "sourceHash16": "2dd2107e781ab395",
+        "compiledFromSingleFile": true
+      }
+    },
+    "amazon": {
+      "slug": "amazon",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "soft",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/amazon/DESIGN.md",
+        "sourceHash16": "6ca6211f68bb0dbb",
+        "compiledFromSingleFile": true
+      }
+    },
+    "amd": {
+      "slug": "amd",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/amd/DESIGN.md",
+        "sourceHash16": "5a5ce1b5f65e4c26",
+        "compiledFromSingleFile": true
+      }
+    },
+    "anthropic": {
+      "slug": "anthropic",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/anthropic/DESIGN.md",
+        "sourceHash16": "dd0176e58fd6eb62",
+        "compiledFromSingleFile": true
+      }
+    },
+    "apple": {
+      "slug": "apple",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/apple/DESIGN.md",
+        "sourceHash16": "8e663d032db35a0c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "asana": {
+      "slug": "asana",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/asana/DESIGN.md",
+        "sourceHash16": "2b53bd6ad5d22177",
+        "compiledFromSingleFile": true
+      }
+    },
+    "asus": {
+      "slug": "asus",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/asus/DESIGN.md",
+        "sourceHash16": "d3cb1100fe9f8262",
+        "compiledFromSingleFile": true
+      }
+    },
+    "atlassian": {
+      "slug": "atlassian",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/atlassian/DESIGN.md",
+        "sourceHash16": "149fbda7025b0177",
+        "compiledFromSingleFile": true
+      }
+    },
+    "behance": {
+      "slug": "behance",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/behance/DESIGN.md",
+        "sourceHash16": "9acaff788e5a5514",
+        "compiledFromSingleFile": true
+      }
+    },
+    "bestbuy": {
+      "slug": "bestbuy",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/bestbuy/DESIGN.md",
+        "sourceHash16": "964124d29ec243ac",
+        "compiledFromSingleFile": true
+      }
+    },
+    "booking": {
+      "slug": "booking",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/booking/DESIGN.md",
+        "sourceHash16": "65a25ce32a0c9397",
+        "compiledFromSingleFile": true
+      }
+    },
+    "box": {
+      "slug": "box",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/box/DESIGN.md",
+        "sourceHash16": "b41e7fff340cb382",
+        "compiledFromSingleFile": true
+      }
+    },
+    "brex": {
+      "slug": "brex",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/brex/DESIGN.md",
+        "sourceHash16": "ed0f5866366b8af5",
+        "compiledFromSingleFile": true
+      }
+    },
+    "clickup": {
+      "slug": "clickup",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/clickup/DESIGN.md",
+        "sourceHash16": "2796cdd4fa3fcb89",
+        "compiledFromSingleFile": true
+      }
+    },
+    "cloudflare": {
+      "slug": "cloudflare",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/cloudflare/DESIGN.md",
+        "sourceHash16": "963a1df3ed6440ae",
+        "compiledFromSingleFile": true
+      }
+    },
+    "coinbase": {
+      "slug": "coinbase",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/coinbase/DESIGN.md",
+        "sourceHash16": "fcfc55429deaea7c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "costco": {
+      "slug": "costco",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/costco/DESIGN.md",
+        "sourceHash16": "da03510b8cbf9c27",
+        "compiledFromSingleFile": true
+      }
+    },
+    "coursera": {
+      "slug": "coursera",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/coursera/DESIGN.md",
+        "sourceHash16": "8121da2a42f1eefc",
+        "compiledFromSingleFile": true
+      }
+    },
+    "datadog": {
+      "slug": "datadog",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/datadog/DESIGN.md",
+        "sourceHash16": "579e3c06f4f8e6f8",
+        "compiledFromSingleFile": true
+      }
+    },
+    "dell": {
+      "slug": "dell",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/dell/DESIGN.md",
+        "sourceHash16": "2182606f59398bdf",
+        "compiledFromSingleFile": true
+      }
+    },
+    "digitalocean": {
+      "slug": "digitalocean",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/digitalocean/DESIGN.md",
+        "sourceHash16": "c1a3e7cff58e0e81",
+        "compiledFromSingleFile": true
+      }
+    },
+    "discord": {
+      "slug": "discord",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/discord/DESIGN.md",
+        "sourceHash16": "385694e62099442b",
+        "compiledFromSingleFile": true
+      }
+    },
+    "docker": {
+      "slug": "docker",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/docker/DESIGN.md",
+        "sourceHash16": "9de5acc13a98307f",
+        "compiledFromSingleFile": true
+      }
+    },
+    "doordash": {
+      "slug": "doordash",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/doordash/DESIGN.md",
+        "sourceHash16": "2cc38152168f0a60",
+        "compiledFromSingleFile": true
+      }
+    },
+    "dribbble": {
+      "slug": "dribbble",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/dribbble/DESIGN.md",
+        "sourceHash16": "2782cb3f63643e0e",
+        "compiledFromSingleFile": true
+      }
+    },
+    "dropbox": {
+      "slug": "dropbox",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/dropbox/DESIGN.md",
+        "sourceHash16": "a0f08cc20dcbaef7",
+        "compiledFromSingleFile": true
+      }
+    },
+    "duolingo": {
+      "slug": "duolingo",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/duolingo/DESIGN.md",
+        "sourceHash16": "6b32d2d1cd63a68c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "ebay": {
+      "slug": "ebay",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "soft",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/ebay/DESIGN.md",
+        "sourceHash16": "e1f4b4b6dac41c52",
+        "compiledFromSingleFile": true
+      }
+    },
+    "epicgames": {
+      "slug": "epicgames",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/epicgames/DESIGN.md",
+        "sourceHash16": "fbf59b382711f44c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "etsy": {
+      "slug": "etsy",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/etsy/DESIGN.md",
+        "sourceHash16": "ad0ba19adeb95330",
+        "compiledFromSingleFile": true
+      }
+    },
+    "expedia": {
+      "slug": "expedia",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/expedia/DESIGN.md",
+        "sourceHash16": "77abf41578f84d53",
+        "compiledFromSingleFile": true
+      }
+    },
+    "figma": {
+      "slug": "figma",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/figma/DESIGN.md",
+        "sourceHash16": "0ac8d6d167e35334",
+        "compiledFromSingleFile": true
+      }
+    },
+    "framer": {
+      "slug": "framer",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/framer/DESIGN.md",
+        "sourceHash16": "653829f4e71a81e3",
+        "compiledFromSingleFile": true
+      }
+    },
+    "github": {
+      "slug": "github",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "soft",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/github/DESIGN.md",
+        "sourceHash16": "b21b5bf4af7605eb",
+        "compiledFromSingleFile": true
+      }
+    },
+    "gitlab": {
+      "slug": "gitlab",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/gitlab/DESIGN.md",
+        "sourceHash16": "b9dbfc76be58223c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "google": {
+      "slug": "google",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/google/DESIGN.md",
+        "sourceHash16": "79b104f98eafb900",
+        "compiledFromSingleFile": true
+      }
+    },
+    "grammarly": {
+      "slug": "grammarly",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/grammarly/DESIGN.md",
+        "sourceHash16": "5891f25a41780c15",
+        "compiledFromSingleFile": true
+      }
+    },
+    "homedepot": {
+      "slug": "homedepot",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/homedepot/DESIGN.md",
+        "sourceHash16": "47b7ee9b114ee316",
+        "compiledFromSingleFile": true
+      }
+    },
+    "hp": {
+      "slug": "hp",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/hp/DESIGN.md",
+        "sourceHash16": "7a33f263de65a33d",
+        "compiledFromSingleFile": true
+      }
+    },
+    "huawei": {
+      "slug": "huawei",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/huawei/DESIGN.md",
+        "sourceHash16": "cdc19259af32325c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "hubspot": {
+      "slug": "hubspot",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/hubspot/DESIGN.md",
+        "sourceHash16": "7d026de9a791e58a",
+        "compiledFromSingleFile": true
+      }
+    },
+    "ikea": {
+      "slug": "ikea",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/ikea/DESIGN.md",
+        "sourceHash16": "9ee97e8350d0b8b0",
+        "compiledFromSingleFile": true
+      }
+    },
+    "instacart": {
+      "slug": "instacart",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/instacart/DESIGN.md",
+        "sourceHash16": "c4249655cce01dfa",
+        "compiledFromSingleFile": true
+      }
+    },
+    "intel": {
+      "slug": "intel",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/intel/DESIGN.md",
+        "sourceHash16": "d87a69b439c595fc",
+        "compiledFromSingleFile": true
+      }
+    },
+    "intercom": {
+      "slug": "intercom",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/intercom/DESIGN.md",
+        "sourceHash16": "18941afd5cc361ce",
+        "compiledFromSingleFile": true
+      }
+    },
+    "klarna": {
+      "slug": "klarna",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/klarna/DESIGN.md",
+        "sourceHash16": "44f55fbbd63d5aec",
+        "compiledFromSingleFile": true
+      }
+    },
+    "lenovo": {
+      "slug": "lenovo",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/lenovo/DESIGN.md",
+        "sourceHash16": "5df48119ff9ab813",
+        "compiledFromSingleFile": true
+      }
+    },
+    "lg": {
+      "slug": "lg",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/lg/DESIGN.md",
+        "sourceHash16": "6d260764cc7d256d",
+        "compiledFromSingleFile": true
+      }
+    },
+    "linear": {
+      "slug": "linear",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/linear/DESIGN.md",
+        "sourceHash16": "1c50a4f036e8dabc",
+        "compiledFromSingleFile": true
+      }
+    },
+    "linkedin": {
+      "slug": "linkedin",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/linkedin/DESIGN.md",
+        "sourceHash16": "1879cbe3fb4364de",
+        "compiledFromSingleFile": true
+      }
+    },
+    "loom": {
+      "slug": "loom",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/loom/DESIGN.md",
+        "sourceHash16": "a90d1bd9494de534",
+        "compiledFromSingleFile": true
+      }
+    },
+    "lowes": {
+      "slug": "lowes",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/lowes/DESIGN.md",
+        "sourceHash16": "8a3d467af5a6b472",
+        "compiledFromSingleFile": true
+      }
+    },
+    "mailchimp": {
+      "slug": "mailchimp",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/mailchimp/DESIGN.md",
+        "sourceHash16": "3b531cb6f33397a7",
+        "compiledFromSingleFile": true
+      }
+    },
+    "mastodon": {
+      "slug": "mastodon",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/mastodon/DESIGN.md",
+        "sourceHash16": "bc2cb674257c4a48",
+        "compiledFromSingleFile": true
+      }
+    },
+    "mcdonalds": {
+      "slug": "mcdonalds",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/mcdonalds/DESIGN.md",
+        "sourceHash16": "5e24d50dae33da0a",
+        "compiledFromSingleFile": true
+      }
+    },
+    "medium": {
+      "slug": "medium",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/medium/DESIGN.md",
+        "sourceHash16": "098bcd60b7097229",
+        "compiledFromSingleFile": true
+      }
+    },
+    "metamask": {
+      "slug": "metamask",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/metamask/DESIGN.md",
+        "sourceHash16": "6ec67ad2b12bd03b",
+        "compiledFromSingleFile": true
+      }
+    },
+    "microsoft": {
+      "slug": "microsoft",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/microsoft/DESIGN.md",
+        "sourceHash16": "d28f0b1811e899ff",
+        "compiledFromSingleFile": true
+      }
+    },
+    "miro": {
+      "slug": "miro",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/miro/DESIGN.md",
+        "sourceHash16": "6f055fc0d71177b7",
+        "compiledFromSingleFile": true
+      }
+    },
+    "monday": {
+      "slug": "monday",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/monday/DESIGN.md",
+        "sourceHash16": "0d57447da0666ae5",
+        "compiledFromSingleFile": true
+      }
+    },
+    "monzo": {
+      "slug": "monzo",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/monzo/DESIGN.md",
+        "sourceHash16": "8d31ec05146cf288",
+        "compiledFromSingleFile": true
+      }
+    },
+    "n26": {
+      "slug": "n26",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/n26/DESIGN.md",
+        "sourceHash16": "5cbd6ed5e65083f7",
+        "compiledFromSingleFile": true
+      }
+    },
+    "netflix": {
+      "slug": "netflix",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "sharp",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/netflix/DESIGN.md",
+        "sourceHash16": "4d713f8b8c2150ab",
+        "compiledFromSingleFile": true
+      }
+    },
+    "netlify": {
+      "slug": "netlify",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/netlify/DESIGN.md",
+        "sourceHash16": "cc21ae29408168e1",
+        "compiledFromSingleFile": true
+      }
+    },
+    "nike": {
+      "slug": "nike",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/nike/DESIGN.md",
+        "sourceHash16": "69db059114c227b2",
+        "compiledFromSingleFile": true
+      }
+    },
+    "notion": {
+      "slug": "notion",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/notion/DESIGN.md",
+        "sourceHash16": "79b4bb5cc3b9b234",
+        "compiledFromSingleFile": true
+      }
+    },
+    "nvidia": {
+      "slug": "nvidia",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/nvidia/DESIGN.md",
+        "sourceHash16": "c57edbfa831de758",
+        "compiledFromSingleFile": true
+      }
+    },
+    "oneplus": {
+      "slug": "oneplus",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/oneplus/DESIGN.md",
+        "sourceHash16": "fd9847bb21b3f24f",
+        "compiledFromSingleFile": true
+      }
+    },
+    "openai": {
+      "slug": "openai",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/openai/DESIGN.md",
+        "sourceHash16": "3f65005684e104eb",
+        "compiledFromSingleFile": true
+      }
+    },
+    "oracle": {
+      "slug": "oracle",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/oracle/DESIGN.md",
+        "sourceHash16": "2716eb47a6c6b2e2",
+        "compiledFromSingleFile": true
+      }
+    },
+    "patreon": {
+      "slug": "patreon",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/patreon/DESIGN.md",
+        "sourceHash16": "0159f826a18c9dc0",
+        "compiledFromSingleFile": true
+      }
+    },
+    "paypal": {
+      "slug": "paypal",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/paypal/DESIGN.md",
+        "sourceHash16": "fbb2ccd0776a7b7b",
+        "compiledFromSingleFile": true
+      }
+    },
+    "playstation": {
+      "slug": "playstation",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/playstation/DESIGN.md",
+        "sourceHash16": "b14c5d4db40c8f7a",
+        "compiledFromSingleFile": true
+      }
+    },
+    "qualcomm": {
+      "slug": "qualcomm",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/qualcomm/DESIGN.md",
+        "sourceHash16": "2cd97426d9dc9565",
+        "compiledFromSingleFile": true
+      }
+    },
+    "realme": {
+      "slug": "realme",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/realme/DESIGN.md",
+        "sourceHash16": "5b3c5039590c41e0",
+        "compiledFromSingleFile": true
+      }
+    },
+    "reddit": {
+      "slug": "reddit",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/reddit/DESIGN.md",
+        "sourceHash16": "775d834c11b57714",
+        "compiledFromSingleFile": true
+      }
+    },
+    "revolut": {
+      "slug": "revolut",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/revolut/DESIGN.md",
+        "sourceHash16": "2e975ea38dd93990",
+        "compiledFromSingleFile": true
+      }
+    },
+    "robinhood": {
+      "slug": "robinhood",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/robinhood/DESIGN.md",
+        "sourceHash16": "c3aaa7007e4273f5",
+        "compiledFromSingleFile": true
+      }
+    },
+    "salesforce": {
+      "slug": "salesforce",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "warm",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/salesforce/DESIGN.md",
+        "sourceHash16": "6d42aabf09194c79",
+        "compiledFromSingleFile": true
+      }
+    },
+    "samsung": {
+      "slug": "samsung",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/samsung/DESIGN.md",
+        "sourceHash16": "8f37d5c450c87bd8",
+        "compiledFromSingleFile": true
+      }
+    },
+    "shopify": {
+      "slug": "shopify",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/shopify/DESIGN.md",
+        "sourceHash16": "721b6ce09e9aeced",
+        "compiledFromSingleFile": true
+      }
+    },
+    "slack": {
+      "slug": "slack",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/slack/DESIGN.md",
+        "sourceHash16": "cbaa4babf230b0a0",
+        "compiledFromSingleFile": true
+      }
+    },
+    "snapchat": {
+      "slug": "snapchat",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/snapchat/DESIGN.md",
+        "sourceHash16": "f5a73a0f8fb26387",
+        "compiledFromSingleFile": true
+      }
+    },
+    "sofi": {
+      "slug": "sofi",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/sofi/DESIGN.md",
+        "sourceHash16": "bf6cde81d26d27fb",
+        "compiledFromSingleFile": true
+      }
+    },
+    "sony": {
+      "slug": "sony",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/sony/DESIGN.md",
+        "sourceHash16": "164dff3e78a0823a",
+        "compiledFromSingleFile": true
+      }
+    },
+    "spotify": {
+      "slug": "spotify",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/spotify/DESIGN.md",
+        "sourceHash16": "1fd43f2ee0a21263",
+        "compiledFromSingleFile": true
+      }
+    },
+    "square": {
+      "slug": "square",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/square/DESIGN.md",
+        "sourceHash16": "ec5ff80b92ec0169",
+        "compiledFromSingleFile": true
+      }
+    },
+    "starbucks": {
+      "slug": "starbucks",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/starbucks/DESIGN.md",
+        "sourceHash16": "dbf963c5b9688bac",
+        "compiledFromSingleFile": true
+      }
+    },
+    "steam": {
+      "slug": "steam",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/steam/DESIGN.md",
+        "sourceHash16": "342dffcfc7e14efe",
+        "compiledFromSingleFile": true
+      }
+    },
+    "stripe": {
+      "slug": "stripe",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/stripe/DESIGN.md",
+        "sourceHash16": "34eb08226d0ae834",
+        "compiledFromSingleFile": true
+      }
+    },
+    "substack": {
+      "slug": "substack",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/substack/DESIGN.md",
+        "sourceHash16": "1398440597db4add",
+        "compiledFromSingleFile": true
+      }
+    },
+    "supabase": {
+      "slug": "supabase",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/supabase/DESIGN.md",
+        "sourceHash16": "8b9ac1d6945057cc",
+        "compiledFromSingleFile": true
+      }
+    },
+    "target": {
+      "slug": "target",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/target/DESIGN.md",
+        "sourceHash16": "8b051dd241c7dad4",
+        "compiledFromSingleFile": true
+      }
+    },
+    "threads": {
+      "slug": "threads",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/threads/DESIGN.md",
+        "sourceHash16": "0f2cef6cbb3b2b6e",
+        "compiledFromSingleFile": true
+      }
+    },
+    "tiktok": {
+      "slug": "tiktok",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/tiktok/DESIGN.md",
+        "sourceHash16": "c42e1ff154873ef3",
+        "compiledFromSingleFile": true
+      }
+    },
+    "trello": {
+      "slug": "trello",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/trello/DESIGN.md",
+        "sourceHash16": "289a60d50531aad8",
+        "compiledFromSingleFile": true
+      }
+    },
+    "tripadvisor": {
+      "slug": "tripadvisor",
+      "layout": "editorial_column",
+      "density": "airy",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/tripadvisor/DESIGN.md",
+        "sourceHash16": "ffe6231a864f49da",
+        "compiledFromSingleFile": true
+      }
+    },
+    "twitch": {
+      "slug": "twitch",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/twitch/DESIGN.md",
+        "sourceHash16": "5ba6acbc4a9e93f1",
+        "compiledFromSingleFile": true
+      }
+    },
+    "uber": {
+      "slug": "uber",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/uber/DESIGN.md",
+        "sourceHash16": "dc3fd587f6ef4595",
+        "compiledFromSingleFile": true
+      }
+    },
+    "udemy": {
+      "slug": "udemy",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "soft",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/udemy/DESIGN.md",
+        "sourceHash16": "af23697a6440ac9f",
+        "compiledFromSingleFile": true
+      }
+    },
+    "venmo": {
+      "slug": "venmo",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "light",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/venmo/DESIGN.md",
+        "sourceHash16": "56d217ccaadf6d08",
+        "compiledFromSingleFile": true
+      }
+    },
+    "vercel": {
+      "slug": "vercel",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/vercel/DESIGN.md",
+        "sourceHash16": "c0a0e0c25ec90362",
+        "compiledFromSingleFile": true
+      }
+    },
+    "walmart": {
+      "slug": "walmart",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/walmart/DESIGN.md",
+        "sourceHash16": "082507acdd037dd2",
+        "compiledFromSingleFile": true
+      }
+    },
+    "wayfair": {
+      "slug": "wayfair",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/wayfair/DESIGN.md",
+        "sourceHash16": "010d7d5ae27020b5",
+        "compiledFromSingleFile": true
+      }
+    },
+    "webflow": {
+      "slug": "webflow",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/webflow/DESIGN.md",
+        "sourceHash16": "1b0fb2b9246ac1c1",
+        "compiledFromSingleFile": true
+      }
+    },
+    "wise": {
+      "slug": "wise",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/wise/DESIGN.md",
+        "sourceHash16": "2627b7ca02de70ae",
+        "compiledFromSingleFile": true
+      }
+    },
+    "x": {
+      "slug": "x",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/x/DESIGN.md",
+        "sourceHash16": "c538d736d7da361c",
+        "compiledFromSingleFile": true
+      }
+    },
+    "xbox": {
+      "slug": "xbox",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "line",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/xbox/DESIGN.md",
+        "sourceHash16": "ccadb63ea17c4548",
+        "compiledFromSingleFile": true
+      }
+    },
+    "xiaomi": {
+      "slug": "xiaomi",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/xiaomi/DESIGN.md",
+        "sourceHash16": "26764503e192f744",
+        "compiledFromSingleFile": true
+      }
+    },
+    "zapier": {
+      "slug": "zapier",
+      "layout": "editorial_column",
+      "density": "normal",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/zapier/DESIGN.md",
+        "sourceHash16": "01072972f2477a4e",
+        "compiledFromSingleFile": true
+      }
+    },
+    "zillow": {
+      "slug": "zillow",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/zillow/DESIGN.md",
+        "sourceHash16": "1b8f077b0e593e73",
+        "compiledFromSingleFile": true
+      }
+    },
+    "zoom": {
+      "slug": "zoom",
+      "layout": "editorial_column",
+      "density": "dense",
+      "tone": "dark",
+      "chartStyle": "bars",
+      "headlineStyle": "heavy",
+      "componentBias": "pill",
+      "sectionOrder": [
+        "masthead",
+        "quote",
+        "kpis",
+        "trend",
+        "meta"
+      ],
+      "isolation": {
+        "source": "design-md/zoom/DESIGN.md",
+        "sourceHash16": "f6ba3c798345d2ca",
+        "compiledFromSingleFile": true
+      }
+    }
+  },
+  "audit": [
+    {
+      "slug": "1password",
+      "source": "design-md/1password/DESIGN.md",
+      "sourceHash16": "81e9cec0134ee9fc",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "acer",
+      "source": "design-md/acer/DESIGN.md",
+      "sourceHash16": "1c65079720d3199f",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "adobe",
+      "source": "design-md/adobe/DESIGN.md",
+      "sourceHash16": "043ad3f20c321fef",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "affirm",
+      "source": "design-md/affirm/DESIGN.md",
+      "sourceHash16": "2a59f75198b5bb2d",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "airbnb",
+      "source": "design-md/airbnb/DESIGN.md",
+      "sourceHash16": "2dd2107e781ab395",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "amazon",
+      "source": "design-md/amazon/DESIGN.md",
+      "sourceHash16": "6ca6211f68bb0dbb",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "amd",
+      "source": "design-md/amd/DESIGN.md",
+      "sourceHash16": "5a5ce1b5f65e4c26",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "anthropic",
+      "source": "design-md/anthropic/DESIGN.md",
+      "sourceHash16": "dd0176e58fd6eb62",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "apple",
+      "source": "design-md/apple/DESIGN.md",
+      "sourceHash16": "8e663d032db35a0c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "asana",
+      "source": "design-md/asana/DESIGN.md",
+      "sourceHash16": "2b53bd6ad5d22177",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "asus",
+      "source": "design-md/asus/DESIGN.md",
+      "sourceHash16": "d3cb1100fe9f8262",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "atlassian",
+      "source": "design-md/atlassian/DESIGN.md",
+      "sourceHash16": "149fbda7025b0177",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "behance",
+      "source": "design-md/behance/DESIGN.md",
+      "sourceHash16": "9acaff788e5a5514",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "bestbuy",
+      "source": "design-md/bestbuy/DESIGN.md",
+      "sourceHash16": "964124d29ec243ac",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "booking",
+      "source": "design-md/booking/DESIGN.md",
+      "sourceHash16": "65a25ce32a0c9397",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "box",
+      "source": "design-md/box/DESIGN.md",
+      "sourceHash16": "b41e7fff340cb382",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "brex",
+      "source": "design-md/brex/DESIGN.md",
+      "sourceHash16": "ed0f5866366b8af5",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "clickup",
+      "source": "design-md/clickup/DESIGN.md",
+      "sourceHash16": "2796cdd4fa3fcb89",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "cloudflare",
+      "source": "design-md/cloudflare/DESIGN.md",
+      "sourceHash16": "963a1df3ed6440ae",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "coinbase",
+      "source": "design-md/coinbase/DESIGN.md",
+      "sourceHash16": "fcfc55429deaea7c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "costco",
+      "source": "design-md/costco/DESIGN.md",
+      "sourceHash16": "da03510b8cbf9c27",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "coursera",
+      "source": "design-md/coursera/DESIGN.md",
+      "sourceHash16": "8121da2a42f1eefc",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "datadog",
+      "source": "design-md/datadog/DESIGN.md",
+      "sourceHash16": "579e3c06f4f8e6f8",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "dell",
+      "source": "design-md/dell/DESIGN.md",
+      "sourceHash16": "2182606f59398bdf",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "digitalocean",
+      "source": "design-md/digitalocean/DESIGN.md",
+      "sourceHash16": "c1a3e7cff58e0e81",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "discord",
+      "source": "design-md/discord/DESIGN.md",
+      "sourceHash16": "385694e62099442b",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "docker",
+      "source": "design-md/docker/DESIGN.md",
+      "sourceHash16": "9de5acc13a98307f",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "doordash",
+      "source": "design-md/doordash/DESIGN.md",
+      "sourceHash16": "2cc38152168f0a60",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "dribbble",
+      "source": "design-md/dribbble/DESIGN.md",
+      "sourceHash16": "2782cb3f63643e0e",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "dropbox",
+      "source": "design-md/dropbox/DESIGN.md",
+      "sourceHash16": "a0f08cc20dcbaef7",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "duolingo",
+      "source": "design-md/duolingo/DESIGN.md",
+      "sourceHash16": "6b32d2d1cd63a68c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "ebay",
+      "source": "design-md/ebay/DESIGN.md",
+      "sourceHash16": "e1f4b4b6dac41c52",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "epicgames",
+      "source": "design-md/epicgames/DESIGN.md",
+      "sourceHash16": "fbf59b382711f44c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "etsy",
+      "source": "design-md/etsy/DESIGN.md",
+      "sourceHash16": "ad0ba19adeb95330",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "expedia",
+      "source": "design-md/expedia/DESIGN.md",
+      "sourceHash16": "77abf41578f84d53",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "figma",
+      "source": "design-md/figma/DESIGN.md",
+      "sourceHash16": "0ac8d6d167e35334",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "framer",
+      "source": "design-md/framer/DESIGN.md",
+      "sourceHash16": "653829f4e71a81e3",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "github",
+      "source": "design-md/github/DESIGN.md",
+      "sourceHash16": "b21b5bf4af7605eb",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "gitlab",
+      "source": "design-md/gitlab/DESIGN.md",
+      "sourceHash16": "b9dbfc76be58223c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "google",
+      "source": "design-md/google/DESIGN.md",
+      "sourceHash16": "79b104f98eafb900",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "grammarly",
+      "source": "design-md/grammarly/DESIGN.md",
+      "sourceHash16": "5891f25a41780c15",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "homedepot",
+      "source": "design-md/homedepot/DESIGN.md",
+      "sourceHash16": "47b7ee9b114ee316",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "hp",
+      "source": "design-md/hp/DESIGN.md",
+      "sourceHash16": "7a33f263de65a33d",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "huawei",
+      "source": "design-md/huawei/DESIGN.md",
+      "sourceHash16": "cdc19259af32325c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "hubspot",
+      "source": "design-md/hubspot/DESIGN.md",
+      "sourceHash16": "7d026de9a791e58a",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "ikea",
+      "source": "design-md/ikea/DESIGN.md",
+      "sourceHash16": "9ee97e8350d0b8b0",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "instacart",
+      "source": "design-md/instacart/DESIGN.md",
+      "sourceHash16": "c4249655cce01dfa",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "intel",
+      "source": "design-md/intel/DESIGN.md",
+      "sourceHash16": "d87a69b439c595fc",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "intercom",
+      "source": "design-md/intercom/DESIGN.md",
+      "sourceHash16": "18941afd5cc361ce",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "klarna",
+      "source": "design-md/klarna/DESIGN.md",
+      "sourceHash16": "44f55fbbd63d5aec",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "lenovo",
+      "source": "design-md/lenovo/DESIGN.md",
+      "sourceHash16": "5df48119ff9ab813",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "lg",
+      "source": "design-md/lg/DESIGN.md",
+      "sourceHash16": "6d260764cc7d256d",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "linear",
+      "source": "design-md/linear/DESIGN.md",
+      "sourceHash16": "1c50a4f036e8dabc",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "linkedin",
+      "source": "design-md/linkedin/DESIGN.md",
+      "sourceHash16": "1879cbe3fb4364de",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "loom",
+      "source": "design-md/loom/DESIGN.md",
+      "sourceHash16": "a90d1bd9494de534",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "lowes",
+      "source": "design-md/lowes/DESIGN.md",
+      "sourceHash16": "8a3d467af5a6b472",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "mailchimp",
+      "source": "design-md/mailchimp/DESIGN.md",
+      "sourceHash16": "3b531cb6f33397a7",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "mastodon",
+      "source": "design-md/mastodon/DESIGN.md",
+      "sourceHash16": "bc2cb674257c4a48",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "mcdonalds",
+      "source": "design-md/mcdonalds/DESIGN.md",
+      "sourceHash16": "5e24d50dae33da0a",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "medium",
+      "source": "design-md/medium/DESIGN.md",
+      "sourceHash16": "098bcd60b7097229",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "metamask",
+      "source": "design-md/metamask/DESIGN.md",
+      "sourceHash16": "6ec67ad2b12bd03b",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "microsoft",
+      "source": "design-md/microsoft/DESIGN.md",
+      "sourceHash16": "d28f0b1811e899ff",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "miro",
+      "source": "design-md/miro/DESIGN.md",
+      "sourceHash16": "6f055fc0d71177b7",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "monday",
+      "source": "design-md/monday/DESIGN.md",
+      "sourceHash16": "0d57447da0666ae5",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "monzo",
+      "source": "design-md/monzo/DESIGN.md",
+      "sourceHash16": "8d31ec05146cf288",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "n26",
+      "source": "design-md/n26/DESIGN.md",
+      "sourceHash16": "5cbd6ed5e65083f7",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "netflix",
+      "source": "design-md/netflix/DESIGN.md",
+      "sourceHash16": "4d713f8b8c2150ab",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "netlify",
+      "source": "design-md/netlify/DESIGN.md",
+      "sourceHash16": "cc21ae29408168e1",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "nike",
+      "source": "design-md/nike/DESIGN.md",
+      "sourceHash16": "69db059114c227b2",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "notion",
+      "source": "design-md/notion/DESIGN.md",
+      "sourceHash16": "79b4bb5cc3b9b234",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "nvidia",
+      "source": "design-md/nvidia/DESIGN.md",
+      "sourceHash16": "c57edbfa831de758",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "oneplus",
+      "source": "design-md/oneplus/DESIGN.md",
+      "sourceHash16": "fd9847bb21b3f24f",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "openai",
+      "source": "design-md/openai/DESIGN.md",
+      "sourceHash16": "3f65005684e104eb",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "oracle",
+      "source": "design-md/oracle/DESIGN.md",
+      "sourceHash16": "2716eb47a6c6b2e2",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "patreon",
+      "source": "design-md/patreon/DESIGN.md",
+      "sourceHash16": "0159f826a18c9dc0",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "paypal",
+      "source": "design-md/paypal/DESIGN.md",
+      "sourceHash16": "fbb2ccd0776a7b7b",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "playstation",
+      "source": "design-md/playstation/DESIGN.md",
+      "sourceHash16": "b14c5d4db40c8f7a",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "qualcomm",
+      "source": "design-md/qualcomm/DESIGN.md",
+      "sourceHash16": "2cd97426d9dc9565",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "realme",
+      "source": "design-md/realme/DESIGN.md",
+      "sourceHash16": "5b3c5039590c41e0",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "reddit",
+      "source": "design-md/reddit/DESIGN.md",
+      "sourceHash16": "775d834c11b57714",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "revolut",
+      "source": "design-md/revolut/DESIGN.md",
+      "sourceHash16": "2e975ea38dd93990",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "robinhood",
+      "source": "design-md/robinhood/DESIGN.md",
+      "sourceHash16": "c3aaa7007e4273f5",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "salesforce",
+      "source": "design-md/salesforce/DESIGN.md",
+      "sourceHash16": "6d42aabf09194c79",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "samsung",
+      "source": "design-md/samsung/DESIGN.md",
+      "sourceHash16": "8f37d5c450c87bd8",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "shopify",
+      "source": "design-md/shopify/DESIGN.md",
+      "sourceHash16": "721b6ce09e9aeced",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "slack",
+      "source": "design-md/slack/DESIGN.md",
+      "sourceHash16": "cbaa4babf230b0a0",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "snapchat",
+      "source": "design-md/snapchat/DESIGN.md",
+      "sourceHash16": "f5a73a0f8fb26387",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "sofi",
+      "source": "design-md/sofi/DESIGN.md",
+      "sourceHash16": "bf6cde81d26d27fb",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "sony",
+      "source": "design-md/sony/DESIGN.md",
+      "sourceHash16": "164dff3e78a0823a",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "spotify",
+      "source": "design-md/spotify/DESIGN.md",
+      "sourceHash16": "1fd43f2ee0a21263",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "square",
+      "source": "design-md/square/DESIGN.md",
+      "sourceHash16": "ec5ff80b92ec0169",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "starbucks",
+      "source": "design-md/starbucks/DESIGN.md",
+      "sourceHash16": "dbf963c5b9688bac",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "steam",
+      "source": "design-md/steam/DESIGN.md",
+      "sourceHash16": "342dffcfc7e14efe",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "stripe",
+      "source": "design-md/stripe/DESIGN.md",
+      "sourceHash16": "34eb08226d0ae834",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "substack",
+      "source": "design-md/substack/DESIGN.md",
+      "sourceHash16": "1398440597db4add",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "supabase",
+      "source": "design-md/supabase/DESIGN.md",
+      "sourceHash16": "8b9ac1d6945057cc",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "target",
+      "source": "design-md/target/DESIGN.md",
+      "sourceHash16": "8b051dd241c7dad4",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "threads",
+      "source": "design-md/threads/DESIGN.md",
+      "sourceHash16": "0f2cef6cbb3b2b6e",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "tiktok",
+      "source": "design-md/tiktok/DESIGN.md",
+      "sourceHash16": "c42e1ff154873ef3",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "trello",
+      "source": "design-md/trello/DESIGN.md",
+      "sourceHash16": "289a60d50531aad8",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "tripadvisor",
+      "source": "design-md/tripadvisor/DESIGN.md",
+      "sourceHash16": "ffe6231a864f49da",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "twitch",
+      "source": "design-md/twitch/DESIGN.md",
+      "sourceHash16": "5ba6acbc4a9e93f1",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "uber",
+      "source": "design-md/uber/DESIGN.md",
+      "sourceHash16": "dc3fd587f6ef4595",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "udemy",
+      "source": "design-md/udemy/DESIGN.md",
+      "sourceHash16": "af23697a6440ac9f",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "venmo",
+      "source": "design-md/venmo/DESIGN.md",
+      "sourceHash16": "56d217ccaadf6d08",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "vercel",
+      "source": "design-md/vercel/DESIGN.md",
+      "sourceHash16": "c0a0e0c25ec90362",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "walmart",
+      "source": "design-md/walmart/DESIGN.md",
+      "sourceHash16": "082507acdd037dd2",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "wayfair",
+      "source": "design-md/wayfair/DESIGN.md",
+      "sourceHash16": "010d7d5ae27020b5",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "webflow",
+      "source": "design-md/webflow/DESIGN.md",
+      "sourceHash16": "1b0fb2b9246ac1c1",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "wise",
+      "source": "design-md/wise/DESIGN.md",
+      "sourceHash16": "2627b7ca02de70ae",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "x",
+      "source": "design-md/x/DESIGN.md",
+      "sourceHash16": "c538d736d7da361c",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "xbox",
+      "source": "design-md/xbox/DESIGN.md",
+      "sourceHash16": "ccadb63ea17c4548",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "xiaomi",
+      "source": "design-md/xiaomi/DESIGN.md",
+      "sourceHash16": "26764503e192f744",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "zapier",
+      "source": "design-md/zapier/DESIGN.md",
+      "sourceHash16": "01072972f2477a4e",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "zillow",
+      "source": "design-md/zillow/DESIGN.md",
+      "sourceHash16": "1b8f077b0e593e73",
+      "compiledFromSingleFile": true
+    },
+    {
+      "slug": "zoom",
+      "source": "design-md/zoom/DESIGN.md",
+      "sourceHash16": "f6ba3c798345d2ca",
+      "compiledFromSingleFile": true
+    }
+  ]
+}

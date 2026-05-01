@@ -1,0 +1,22 @@
+{
+  "slug": "n26",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/n26/DESIGN.md",
+    "sourceHash16": "5cbd6ed5e65083f7",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

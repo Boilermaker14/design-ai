@@ -1,0 +1,22 @@
+{
+  "slug": "patreon",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/patreon/DESIGN.md",
+    "sourceHash16": "0159f826a18c9dc0",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

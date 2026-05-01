@@ -1,0 +1,22 @@
+{
+  "slug": "miro",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/miro/DESIGN.md",
+    "sourceHash16": "6f055fc0d71177b7",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

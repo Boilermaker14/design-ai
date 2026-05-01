@@ -1,0 +1,22 @@
+{
+  "slug": "wayfair",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/wayfair/DESIGN.md",
+    "sourceHash16": "010d7d5ae27020b5",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

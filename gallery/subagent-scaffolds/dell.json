@@ -1,0 +1,22 @@
+{
+  "slug": "dell",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/dell/DESIGN.md",
+    "sourceHash16": "2182606f59398bdf",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

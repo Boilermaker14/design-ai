@@ -1,0 +1,22 @@
+{
+  "slug": "netflix",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "sharp",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/netflix/DESIGN.md",
+    "sourceHash16": "4d713f8b8c2150ab",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

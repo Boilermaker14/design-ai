@@ -1,0 +1,22 @@
+{
+  "slug": "intercom",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/intercom/DESIGN.md",
+    "sourceHash16": "18941afd5cc361ce",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

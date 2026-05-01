@@ -1,0 +1,22 @@
+{
+  "slug": "coursera",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "warm",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/coursera/DESIGN.md",
+    "sourceHash16": "8121da2a42f1eefc",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

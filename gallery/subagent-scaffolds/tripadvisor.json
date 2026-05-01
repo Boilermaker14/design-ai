@@ -1,0 +1,22 @@
+{
+  "slug": "tripadvisor",
+  "layout": "editorial_column",
+  "density": "airy",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/tripadvisor/DESIGN.md",
+    "sourceHash16": "ffe6231a864f49da",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

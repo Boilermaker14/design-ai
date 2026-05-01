@@ -1,0 +1,22 @@
+{
+  "slug": "intel",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/intel/DESIGN.md",
+    "sourceHash16": "d87a69b439c595fc",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "instacart",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/instacart/DESIGN.md",
+    "sourceHash16": "c4249655cce01dfa",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

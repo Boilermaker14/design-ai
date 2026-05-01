@@ -1,0 +1,22 @@
+{
+  "slug": "walmart",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/walmart/DESIGN.md",
+    "sourceHash16": "082507acdd037dd2",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

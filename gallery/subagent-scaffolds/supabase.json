@@ -1,0 +1,22 @@
+{
+  "slug": "supabase",
+  "layout": "editorial_column",
+  "density": "airy",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/supabase/DESIGN.md",
+    "sourceHash16": "8b9ac1d6945057cc",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

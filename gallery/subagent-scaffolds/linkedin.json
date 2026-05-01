@@ -1,0 +1,22 @@
+{
+  "slug": "linkedin",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/linkedin/DESIGN.md",
+    "sourceHash16": "1879cbe3fb4364de",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

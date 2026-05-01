@@ -1,0 +1,22 @@
+{
+  "slug": "google",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "warm",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/google/DESIGN.md",
+    "sourceHash16": "79b104f98eafb900",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

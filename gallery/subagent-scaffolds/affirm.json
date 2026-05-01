@@ -1,0 +1,22 @@
+{
+  "slug": "affirm",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/affirm/DESIGN.md",
+    "sourceHash16": "2a59f75198b5bb2d",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

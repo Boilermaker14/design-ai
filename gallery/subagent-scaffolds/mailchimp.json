@@ -1,0 +1,22 @@
+{
+  "slug": "mailchimp",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/mailchimp/DESIGN.md",
+    "sourceHash16": "3b531cb6f33397a7",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

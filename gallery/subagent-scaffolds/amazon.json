@@ -1,0 +1,22 @@
+{
+  "slug": "amazon",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "soft",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/amazon/DESIGN.md",
+    "sourceHash16": "6ca6211f68bb0dbb",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

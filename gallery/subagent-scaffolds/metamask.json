@@ -1,0 +1,22 @@
+{
+  "slug": "metamask",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/metamask/DESIGN.md",
+    "sourceHash16": "6ec67ad2b12bd03b",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

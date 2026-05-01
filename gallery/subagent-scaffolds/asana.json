@@ -1,0 +1,22 @@
+{
+  "slug": "asana",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/asana/DESIGN.md",
+    "sourceHash16": "2b53bd6ad5d22177",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

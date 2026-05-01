@@ -1,0 +1,22 @@
+{
+  "slug": "uber",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/uber/DESIGN.md",
+    "sourceHash16": "dc3fd587f6ef4595",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

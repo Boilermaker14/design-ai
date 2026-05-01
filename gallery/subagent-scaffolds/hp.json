@@ -1,0 +1,22 @@
+{
+  "slug": "hp",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/hp/DESIGN.md",
+    "sourceHash16": "7a33f263de65a33d",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

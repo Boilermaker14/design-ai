@@ -1,0 +1,22 @@
+{
+  "slug": "datadog",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/datadog/DESIGN.md",
+    "sourceHash16": "579e3c06f4f8e6f8",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

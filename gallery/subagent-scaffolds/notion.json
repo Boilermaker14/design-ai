@@ -1,0 +1,22 @@
+{
+  "slug": "notion",
+  "layout": "editorial_column",
+  "density": "airy",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/notion/DESIGN.md",
+    "sourceHash16": "79b4bb5cc3b9b234",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

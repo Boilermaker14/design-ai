@@ -1,0 +1,22 @@
+{
+  "slug": "airbnb",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/airbnb/DESIGN.md",
+    "sourceHash16": "2dd2107e781ab395",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

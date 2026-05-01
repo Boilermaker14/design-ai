@@ -1,0 +1,22 @@
+{
+  "slug": "target",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/target/DESIGN.md",
+    "sourceHash16": "8b051dd241c7dad4",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

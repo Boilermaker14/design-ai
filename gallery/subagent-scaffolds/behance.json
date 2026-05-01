@@ -1,0 +1,22 @@
+{
+  "slug": "behance",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/behance/DESIGN.md",
+    "sourceHash16": "9acaff788e5a5514",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

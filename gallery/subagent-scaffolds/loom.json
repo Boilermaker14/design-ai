@@ -1,0 +1,22 @@
+{
+  "slug": "loom",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/loom/DESIGN.md",
+    "sourceHash16": "a90d1bd9494de534",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "duolingo",
+  "layout": "editorial_column",
+  "density": "airy",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/duolingo/DESIGN.md",
+    "sourceHash16": "6b32d2d1cd63a68c",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

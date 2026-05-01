@@ -1,0 +1,22 @@
+{
+  "slug": "netlify",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/netlify/DESIGN.md",
+    "sourceHash16": "cc21ae29408168e1",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

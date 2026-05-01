@@ -1,0 +1,22 @@
+{
+  "slug": "snapchat",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/snapchat/DESIGN.md",
+    "sourceHash16": "f5a73a0f8fb26387",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

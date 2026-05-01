@@ -1,0 +1,22 @@
+{
+  "slug": "microsoft",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/microsoft/DESIGN.md",
+    "sourceHash16": "d28f0b1811e899ff",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

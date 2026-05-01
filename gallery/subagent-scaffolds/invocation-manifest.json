@@ -1,0 +1,937 @@
+{
+  "meta": {
+    "count": 116,
+    "successful": 116,
+    "mode": "one-process-per-brand"
+  },
+  "records": [
+    {
+      "slug": "1password",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py 1password",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\1password.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "acer",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py acer",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\acer.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "adobe",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py adobe",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\adobe.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "affirm",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py affirm",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\affirm.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "airbnb",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py airbnb",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\airbnb.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "amazon",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py amazon",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\amazon.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "amd",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py amd",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\amd.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "anthropic",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py anthropic",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\anthropic.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "apple",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py apple",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\apple.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "asana",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py asana",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\asana.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "asus",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py asus",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\asus.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "atlassian",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py atlassian",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\atlassian.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "behance",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py behance",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\behance.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "bestbuy",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py bestbuy",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\bestbuy.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "booking",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py booking",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\booking.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "box",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py box",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\box.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "brex",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py brex",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\brex.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "clickup",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py clickup",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\clickup.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "cloudflare",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py cloudflare",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\cloudflare.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "coinbase",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py coinbase",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\coinbase.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "costco",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py costco",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\costco.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "coursera",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py coursera",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\coursera.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "datadog",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py datadog",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\datadog.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "dell",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py dell",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\dell.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "digitalocean",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py digitalocean",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\digitalocean.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "discord",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py discord",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\discord.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "docker",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py docker",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\docker.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "doordash",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py doordash",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\doordash.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "dribbble",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py dribbble",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\dribbble.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "dropbox",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py dropbox",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\dropbox.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "duolingo",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py duolingo",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\duolingo.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "ebay",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py ebay",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\ebay.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "epicgames",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py epicgames",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\epicgames.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "etsy",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py etsy",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\etsy.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "expedia",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py expedia",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\expedia.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "figma",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py figma",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\figma.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "framer",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py framer",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\framer.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "github",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py github",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\github.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "gitlab",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py gitlab",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\gitlab.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "google",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py google",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\google.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "grammarly",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py grammarly",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\grammarly.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "homedepot",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py homedepot",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\homedepot.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "hp",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py hp",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\hp.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "huawei",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py huawei",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\huawei.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "hubspot",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py hubspot",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\hubspot.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "ikea",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py ikea",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\ikea.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "instacart",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py instacart",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\instacart.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "intel",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py intel",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\intel.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "intercom",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py intercom",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\intercom.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "klarna",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py klarna",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\klarna.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "lenovo",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py lenovo",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\lenovo.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "lg",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py lg",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\lg.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "linear",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py linear",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\linear.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "linkedin",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py linkedin",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\linkedin.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "loom",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py loom",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\loom.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "lowes",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py lowes",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\lowes.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "mailchimp",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py mailchimp",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\mailchimp.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "mastodon",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py mastodon",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\mastodon.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "mcdonalds",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py mcdonalds",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\mcdonalds.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "medium",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py medium",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\medium.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "metamask",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py metamask",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\metamask.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "microsoft",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py microsoft",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\microsoft.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "miro",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py miro",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\miro.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "monday",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py monday",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\monday.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "monzo",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py monzo",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\monzo.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "n26",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py n26",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\n26.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "netflix",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py netflix",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\netflix.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "netlify",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py netlify",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\netlify.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "nike",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py nike",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\nike.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "notion",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py notion",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\notion.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "nvidia",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py nvidia",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\nvidia.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "oneplus",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py oneplus",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\oneplus.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "openai",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py openai",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\openai.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "oracle",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py oracle",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\oracle.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "patreon",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py patreon",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\patreon.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "paypal",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py paypal",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\paypal.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "playstation",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py playstation",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\playstation.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "qualcomm",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py qualcomm",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\qualcomm.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "realme",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py realme",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\realme.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "reddit",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py reddit",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\reddit.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "revolut",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py revolut",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\revolut.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "robinhood",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py robinhood",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\robinhood.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "salesforce",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py salesforce",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\salesforce.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "samsung",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py samsung",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\samsung.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "shopify",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py shopify",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\shopify.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "slack",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py slack",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\slack.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "snapchat",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py snapchat",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\snapchat.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "sofi",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py sofi",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\sofi.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "sony",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py sony",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\sony.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "spotify",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py spotify",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\spotify.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "square",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py square",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\square.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "starbucks",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py starbucks",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\starbucks.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "steam",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py steam",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\steam.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "stripe",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py stripe",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\stripe.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "substack",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py substack",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\substack.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "supabase",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py supabase",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\supabase.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "target",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py target",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\target.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "threads",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py threads",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\threads.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "tiktok",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py tiktok",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\tiktok.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "trello",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py trello",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\trello.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "tripadvisor",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py tripadvisor",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\tripadvisor.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "twitch",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py twitch",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\twitch.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "uber",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py uber",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\uber.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "udemy",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py udemy",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\udemy.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "venmo",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py venmo",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\venmo.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "vercel",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py vercel",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\vercel.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "walmart",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py walmart",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\walmart.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "wayfair",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py wayfair",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\wayfair.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "webflow",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py webflow",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\webflow.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "wise",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py wise",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\wise.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "x",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py x",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\x.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "xbox",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py xbox",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\xbox.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "xiaomi",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py xiaomi",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\xiaomi.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "zapier",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py zapier",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\zapier.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "zillow",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py zillow",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\zillow.json",
+      "stderr": "",
+      "isolatedProcess": true
+    },
+    {
+      "slug": "zoom",
+      "command": "C:\\ProgramData\\miniforge3\\envs\\pystream\\python.exe tools/compile_one_scaffold.py zoom",
+      "exitCode": 0,
+      "stdout": "Wrote C:\\GitHub\\design-ai\\gallery\\subagent-scaffolds\\zoom.json",
+      "stderr": "",
+      "isolatedProcess": true
+    }
+  ]
+}

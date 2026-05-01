@@ -1,0 +1,22 @@
+{
+  "slug": "wise",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/wise/DESIGN.md",
+    "sourceHash16": "2627b7ca02de70ae",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

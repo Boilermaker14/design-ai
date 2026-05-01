@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design AI Systems Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="gallery-data.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="page-header">
+        <div class="hero-copy">
+          <p class="eyebrow">Synthetic demo gallery</p>
+          <h1>Dashboard, widget, report, and newsletter previews for every DESIGN.md</h1>
+          <p class="intro">
+            Each card below uses a shared synthetic business dataset and reusable editorial copy.
+            Only the styling changes, so you can compare how each design system behaves on graph-heavy product surfaces.
+          </p>
+        </div>
+
+        <div class="controls-panel">
+          <label class="search-field">
+            <span>Search brands</span>
+            <input id="searchInput" type="search" placeholder="Search company or style" />
+          </label>
+
+          <div class="control-group">
+            <span class="group-label">Preview mode</span>
+            <div id="previewTabs" class="chip-row"></div>
+          </div>
+
+          <div class="control-group">
+            <span class="group-label">Category</span>
+            <div id="categoryTabs" class="chip-row"></div>
+          </div>
+        </div>
+      </header>
+
+      <section id="summaryBar" class="summary-bar"></section>
+      <main id="galleryGrid" class="gallery-grid"></main>
+    </div>
+  </body>
+</html>

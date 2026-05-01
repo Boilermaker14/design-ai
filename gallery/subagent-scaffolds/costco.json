@@ -1,0 +1,22 @@
+{
+  "slug": "costco",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/costco/DESIGN.md",
+    "sourceHash16": "da03510b8cbf9c27",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

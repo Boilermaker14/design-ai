@@ -1,0 +1,22 @@
+{
+  "slug": "slack",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/slack/DESIGN.md",
+    "sourceHash16": "cbaa4babf230b0a0",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

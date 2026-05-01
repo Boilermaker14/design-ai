@@ -1,0 +1,22 @@
+{
+  "slug": "booking",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/booking/DESIGN.md",
+    "sourceHash16": "65a25ce32a0c9397",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

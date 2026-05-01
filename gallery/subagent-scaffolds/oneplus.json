@@ -1,0 +1,22 @@
+{
+  "slug": "oneplus",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/oneplus/DESIGN.md",
+    "sourceHash16": "fd9847bb21b3f24f",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

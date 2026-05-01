@@ -1,0 +1,22 @@
+{
+  "slug": "discord",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/discord/DESIGN.md",
+    "sourceHash16": "385694e62099442b",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

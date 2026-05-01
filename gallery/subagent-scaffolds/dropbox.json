@@ -1,0 +1,22 @@
+{
+  "slug": "dropbox",
+  "layout": "editorial_column",
+  "density": "airy",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/dropbox/DESIGN.md",
+    "sourceHash16": "a0f08cc20dcbaef7",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

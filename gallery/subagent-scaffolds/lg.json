@@ -1,0 +1,22 @@
+{
+  "slug": "lg",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/lg/DESIGN.md",
+    "sourceHash16": "6d260764cc7d256d",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "digitalocean",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/digitalocean/DESIGN.md",
+    "sourceHash16": "c1a3e7cff58e0e81",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "twitch",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/twitch/DESIGN.md",
+    "sourceHash16": "5ba6acbc4a9e93f1",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

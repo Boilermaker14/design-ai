@@ -1,0 +1,22 @@
+{
+  "slug": "square",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/square/DESIGN.md",
+    "sourceHash16": "ec5ff80b92ec0169",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

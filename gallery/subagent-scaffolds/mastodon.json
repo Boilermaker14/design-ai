@@ -1,0 +1,22 @@
+{
+  "slug": "mastodon",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/mastodon/DESIGN.md",
+    "sourceHash16": "bc2cb674257c4a48",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

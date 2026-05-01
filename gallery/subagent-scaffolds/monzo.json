@@ -1,0 +1,22 @@
+{
+  "slug": "monzo",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "warm",
+  "chartStyle": "line",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/monzo/DESIGN.md",
+    "sourceHash16": "8d31ec05146cf288",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

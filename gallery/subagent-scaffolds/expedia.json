@@ -1,0 +1,22 @@
+{
+  "slug": "expedia",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "light",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/expedia/DESIGN.md",
+    "sourceHash16": "77abf41578f84d53",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

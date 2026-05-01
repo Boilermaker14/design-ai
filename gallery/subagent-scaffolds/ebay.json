@@ -1,0 +1,22 @@
+{
+  "slug": "ebay",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "soft",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/ebay/DESIGN.md",
+    "sourceHash16": "e1f4b4b6dac41c52",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

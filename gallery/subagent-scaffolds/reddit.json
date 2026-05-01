@@ -1,0 +1,22 @@
+{
+  "slug": "reddit",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/reddit/DESIGN.md",
+    "sourceHash16": "775d834c11b57714",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

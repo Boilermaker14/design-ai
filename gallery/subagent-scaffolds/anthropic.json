@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/anthropic/DESIGN.md",
+    "sourceHash16": "dd0176e58fd6eb62",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

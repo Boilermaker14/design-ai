@@ -1,0 +1,22 @@
+{
+  "slug": "zapier",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/zapier/DESIGN.md",
+    "sourceHash16": "01072972f2477a4e",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

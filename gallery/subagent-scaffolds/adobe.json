@@ -1,0 +1,22 @@
+{
+  "slug": "adobe",
+  "layout": "editorial_column",
+  "density": "dense",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/adobe/DESIGN.md",
+    "sourceHash16": "043ad3f20c321fef",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}

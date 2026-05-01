@@ -1,0 +1,22 @@
+{
+  "slug": "doordash",
+  "layout": "editorial_column",
+  "density": "normal",
+  "tone": "dark",
+  "chartStyle": "bars",
+  "headlineStyle": "heavy",
+  "componentBias": "pill",
+  "sectionOrder": [
+    "masthead",
+    "quote",
+    "kpis",
+    "trend",
+    "meta"
+  ],
+  "isolation": {
+    "source": "design-md/doordash/DESIGN.md",
+    "sourceHash16": "2cc38152168f0a60",
+    "compiledFromSingleFile": true,
+    "invocation": "isolated-process"
+  }
+}
